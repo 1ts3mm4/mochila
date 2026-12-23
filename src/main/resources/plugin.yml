@@ -1,0 +1,5 @@
+name: Mochilas
+version: 1.0.0
+main: mochilas.Mochilas
+api-version: "26.3"
+description: Mochilas crafteables de 27 espacios
